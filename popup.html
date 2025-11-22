@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css"/>
+  </head>
+  <body>
+    <div id="app">
+      <h3>Collected notes</h3>
+      <p id="error-message"></p>
+      <p>Enter name of the collection, in which the note will be stored:</p>
+      <input placeholder="collection name" class="collection-name">
+      <button class="save-collection">save</button>
+      <p>Notes collected so far:</p>
+      <ul class="thumbnails"></ul>
+    </div>
+    <script src="/deps/idb-file-storage.js"></script>
+    <script src="/deps/uuidv4.js"></script>
+    <script src="/utils/handle-window-drag-and-drop.js"></script>
+    <script src="/utils/note-store.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

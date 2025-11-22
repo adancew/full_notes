@@ -1,0 +1,25 @@
+@import "shared.css";
+
+html, body {
+  
+  margin: 0;
+  padding: 0;
+  margin-left: 1em;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+
+}
+
+.save-collection {
+  margin-top: 5px;
+  padding: 5px;
+  width: 100px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}

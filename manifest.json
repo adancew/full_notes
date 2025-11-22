@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "full notes v1",
+  "version": "1.0",
+
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon.png"
+  },
+
+  "browser_action": {
+    "default_icon": {
+      "48": "images/icon.png"
+    },
+    "default_title": "Collected Notes"
+  },
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "permissions": [
+    "contextMenus",
+    "<all_urls>"
+  ]
+}

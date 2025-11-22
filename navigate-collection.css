@@ -1,0 +1,70 @@
+@import "shared.css";
+
+
+#app{
+  display:flex;
+}
+
+
+.mainContent{
+  flex: 70%;
+
+}
+
+.sideColumn {
+  flex: 30%;
+  max-width: 220px;
+  margin-right: 10px;
+  padding-right: 10px;
+  border-right: #AAA 2px solid;
+}
+
+.collectionItem {
+  border: 1px solid #444;
+  padding-left: 5px;
+  border-radius: 2px;      
+  background-color: #f9f9f9; 
+  word-wrap: break-word;
+}
+
+.collectionItem:hover {
+  background-color: lightblue;
+}
+
+.selectedCollection {
+  font-weight: bold;
+  background-color:rgb(228, 241, 246);
+}
+
+.notes{
+  padding-right: 30px;
+  padding-left: 30px;
+  
+}
+
+ul.notes div {
+  margin: 0;
+  
+  border: 1px solid #AAA;
+  border-radius: 2px;  
+  padding-left: 10px;
+
+  list-style-type: none;
+  max-height:105px;
+  line-height: 20px;
+  max-width: 100%;
+  display: -webkit-box;
+  line-clamp: 4;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+}
+
+ul.notes div:hover {
+  background-color: rgb(228, 241, 246);
+  cursor: pointer;
+  
+}
+
+

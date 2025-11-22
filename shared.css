@@ -1,0 +1,22 @@
+ul.thumbnails {
+  padding: 0;
+}
+
+ul.thumbnails li {
+  margin-right: 20px;
+  padding-bottom: 10px;
+  border: 1px solid #AAA;
+  border-radius: 2px;  
+  padding-left: 10px;
+
+  list-style-type: none;
+}
+
+.error {
+  background: rgba(255,0,0,0.4);
+}
+
+.success {
+  background: rgba(0,255,0,0.4);
+}
+

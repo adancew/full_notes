@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="navigate-collection.css"/>
+  </head>
+  <body>
+    <div id="app">
+      <div class="sideColumn">
+        <h3>Collections</h3>
+        <div class="btnContainer"></div>
+      </div>
+
+      <div class="mainContent">
+        <div class="control-panel">
+          <h3>Stored texts</h3>
+          <input placeholder="search in notes" class="text-filter">
+
+          <button class="reload-texts">search</button>
+          <button class="delete-texts">delete all displayed below</button>
+        </div>
+        <ul class="notes"></ul>
+      </div>
+      
+    </div>
+
+    <script src="/deps/idb-file-storage.js"></script>
+    <script src="/deps/uuidv4.js"></script>
+    <script src="/utils/handle-window-drag-and-drop.js"></script>
+    <script src="/utils/note-store.js"></script>
+    <script src="navigate-collection.js"></script>
+    
+  </body>
+</html>
